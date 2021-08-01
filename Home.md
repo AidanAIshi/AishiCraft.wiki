@@ -1,4 +1,4 @@
-Welcome to the AishiCraft wiki!
+Welcome to the AishiCraft wiki! (Old Wiki)
 
 BIOMS: (For Now)
 
